@@ -197,9 +197,10 @@ struct {
     ProtocolVersion version = mls10;
     WireFormat wire_format;
     select (MLSMessage.wire_format) {
-        /* cases defined in RFC 9420 */
+        ...
         case mls_partial_group_info:
             PartialGroupInfo partial_group_info;
+        ...
     };
 } MLSMessage;
 ~~~
